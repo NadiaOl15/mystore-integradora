@@ -13,6 +13,9 @@
   <property name="windowTitle">
    <string>MainWindow</string>
   </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: rgb(253, 154, 122);</string>
+  </property>
   <widget class="QWidget" name="centralwidget">
    <widget class="QStackedWidget" name="stackedWidget">
     <property name="geometry">
@@ -22,6 +25,9 @@
       <width>701</width>
       <height>541</height>
      </rect>
+    </property>
+    <property name="currentIndex">
+     <number>2</number>
     </property>
     <widget class="QWidget" name="page01"/>
     <widget class="QWidget" name="page03"/>
@@ -95,6 +101,9 @@
    </property>
   </action>
   <action name="actionMostrar_ventas">
+   <property name="enabled">
+    <bool>false</bool>
+   </property>
    <property name="text">
     <string>Mostrar ventas</string>
    </property>

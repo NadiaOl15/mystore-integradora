@@ -1,0 +1,76 @@
+/* Estilo general */
+QWidget {
+    background-color: #f8f2dc;
+    color: #ab7f62;
+    font-family: "helvetica";
+    font-size: 14px;
+}
+
+/* Botones */
+QPushButton {
+    background-color: #dde7dc;
+    color: #ab7f62;
+    border: 1px solid #79c8b2;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+QPushButton:hover {
+    background-color: #b3d9ce;
+    color: #815e47;
+}
+
+QPushButton:pressed {
+    background-color: #dde7dc;
+    color: #ab7f62;
+}
+
+/* Etiquetas */
+QLabel {
+    color: #ab7f62;
+    font-weight: bold;
+}
+
+/* Tabla */
+QTableWidget {
+    background-color: #fee1c1;
+    alternate-background-color: #faca80;
+    gridline-color: #fd9a7a;
+}
+
+/* Header de la tabla */
+QHeaderView::section {
+    background-color: #ffb49b;
+    color: white;
+    padding: 4px;
+    border: none;
+}
+
+/* Entradas de texto */
+QLineEdit, QTextEdit, QSpinBox, QDoubleSpinBox, QComboBox {
+    background-color: #fee1c1;
+    color: #ab7f62;
+    border: 1px solid #fd9a7a;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+QLineEdit:focus, QTextEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus, QComboBox:focus {
+    border: 1px solid #CFA18D;
+}    
+
+/* Estilo de los menús */
+QMenuBar {
+    background-color: #fd9a7a;
+    color: white;
+}  
+
+QMenu:item {
+    background-color: #faca80;
+    color: #ab7f62;
+}
+
+QMenu::item:selected {
+    background-color: #f5d8ac;
+    color: #ab7f62;
+}

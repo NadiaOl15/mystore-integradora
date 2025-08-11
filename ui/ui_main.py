@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'mainzFeEhI.ui'
+## Form generated from reading UI file 'mainiMgnVa.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.9.1
 ##
@@ -24,6 +24,7 @@ class Ui_MainWindow(object):
         if not MainWindow.objectName():
             MainWindow.setObjectName(u"MainWindow")
         MainWindow.resize(800, 600)
+        MainWindow.setStyleSheet(u"")
         self.actionSalir = QAction(MainWindow)
         self.actionSalir.setObjectName(u"actionSalir")
         self.actionCategorias = QAction(MainWindow)
@@ -32,8 +33,6 @@ class Ui_MainWindow(object):
         self.actionProductos.setObjectName(u"actionProductos")
         self.actionAgregar_venta = QAction(MainWindow)
         self.actionAgregar_venta.setObjectName(u"actionAgregar_venta")
-        self.actionMostrar_ventas = QAction(MainWindow)
-        self.actionMostrar_ventas.setObjectName(u"actionMostrar_ventas")
         self.actionAyuda = QAction(MainWindow)
         self.actionAyuda.setObjectName(u"actionAyuda")
         self.centralwidget = QWidget(MainWindow)
@@ -81,10 +80,12 @@ class Ui_MainWindow(object):
         self.menuProductos.addAction(self.actionCategorias)
         self.menuProductos.addAction(self.actionProductos)
         self.menuVentas.addAction(self.actionAgregar_venta)
-        self.menuVentas.addAction(self.actionMostrar_ventas)
         self.menuAyuda.addAction(self.actionAyuda)
 
         self.retranslateUi(MainWindow)
+
+        self.stackedWidget.setCurrentIndex(0)
+
 
         QMetaObject.connectSlotsByName(MainWindow)
     # setupUi
@@ -98,7 +99,6 @@ class Ui_MainWindow(object):
         self.actionCategorias.setText(QCoreApplication.translate("MainWindow", u"Categorias", None))
         self.actionProductos.setText(QCoreApplication.translate("MainWindow", u"Productos", None))
         self.actionAgregar_venta.setText(QCoreApplication.translate("MainWindow", u"Agregar venta", None))
-        self.actionMostrar_ventas.setText(QCoreApplication.translate("MainWindow", u"Mostrar ventas", None))
         self.actionAyuda.setText(QCoreApplication.translate("MainWindow", u"Ayuda", None))
         self.menuArchivo.setTitle(QCoreApplication.translate("MainWindow", u"Archivo", None))
         self.menuProductos.setTitle(QCoreApplication.translate("MainWindow", u"Productos", None))
